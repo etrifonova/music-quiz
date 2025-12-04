@@ -1,28 +1,28 @@
 export const quizData = [
-//   {
-//     audio: "./audio/01.mp3",
-//     artist: "Стас Михайлов",
-//     song: "Сердце из чистого золота",
-//     hint: "Без тебя, без тебя",
-//   },
-  // {
-  //   audio: "./audio/02.mp3",
-  //   artist: "Tito & Tarantula",
-  //   song: "After Dark",
-  //   hint: "Один из них как паук",
-  // },
-  // {
-  //   audio: "./audio/03.mp3",
-  //   artist: "David Guetta Kid Cudi",
-  //   song: "Memories",
-  //   hint: "Самый популярный DJ и непонятный чувак",
-  // },
-  // {
-  //   audio: "./audio/04.mp3",
-  //   artist: "Santana Rob Thomas",
-  //   song: "Smooth",
-  //   hint: "Как сатана и еще один чувак",
-  // },
+  {
+    audio: "./audio/01.mp3",
+    artist: "Стас Михайлов",
+    song: "Сердце из чистого золота",
+    hint: "Без тебя, без тебя",
+  },
+  {
+    audio: "./audio/02.mp3",
+    artist: "Tito & Tarantula",
+    song: "After Dark",
+    hint: "Один из них как паук",
+  },
+  {
+    audio: "./audio/03.mp3",
+    artist: "David Guetta Kid Cudi",
+    song: "Memories",
+    hint: "Самый популярный DJ и непонятный чувак",
+  },
+  {
+    audio: "./audio/04.mp3",
+    artist: "Santana Rob Thomas",
+    song: "Smooth",
+    hint: "Как сатана и еще один чувак",
+  },
   {
     audio: "./audio/05.mp3",
     artist: "The Beloved",
@@ -35,12 +35,12 @@ export const quizData = [
     song: "il me dit que je suis belle",
     hint: "Фамилия почти как у змеи из \"Книги джунглей\"",
   },
-  // {
-  //   audio: "./audio/07.mp3",
-  //   artist: "Johnny Hates Jazz",
-  //   song: "Shattered Dreams",
-  //   hint: "Тёзка Леннона не любит определённый жанр музыки",
-  // },
+  {
+    audio: "./audio/07.mp3",
+    artist: "Johnny Hates Jazz",
+    song: "Shattered Dreams",
+    hint: "Тёзка Леннона не любит определённый жанр музыки",
+  },
   {
     audio: "./audio/08.mp3",
     artist: "Lara Fabian",
@@ -53,12 +53,12 @@ export const quizData = [
     song: "Sous Le Ciel De Paris",
     hint: "Первая буква имени: Z",
   },
-  // {
-  //   audio: "./audio/10.mp3",
-  //   artist: "Rag'n'Bone Man",
-  //   song: "Human",
-  //   hint: "R _ _'_'B _ _ _ M _ _",
-  // },
+  {
+    audio: "./audio/10.mp3",
+    artist: "Rag'n'Bone Man",
+    song: "Human",
+    hint: "R _ _'_'B _ _ _ M _ _",
+  },
   {
     audio: "./audio/11.mp3",
     artist: "Hozier",
@@ -120,12 +120,12 @@ export const quizData = [
     song: "«Numb» — песня голландско-израильского исполнителя Дотана, выпущенная 29 мая 2019 года в качестве ведущего сингла с одноимённого мини-альбома на лейбле «7 Layers».",
     hint: "1 слово (5 букв): D _ _ _ _",
   },
-  // {
-  //   audio: "./audio/21.mp3",
-  //   artist: "Бонд с кнопкой",
-  //   song: "На кухни",
-  //   hint: "3 слова (4 буквы, 1 буква, 7 букв): Б _ _ _  с  к _ _ _ _ _ _",
-  // },
+  {
+    audio: "./audio/21.mp3",
+    artist: "Бонд с кнопкой",
+    song: "На кухни",
+    hint: "3 слова (4 буквы, 1 буква, 7 букв): Б _ _ _  с  к _ _ _ _ _ _",
+  },
   {
     audio: "./audio/22.mp3",
     artist: "Elman Trida",
@@ -275,6 +275,30 @@ export const quizData = [
     artist: "Kygo Parson James",
     song: "«Stole the Show» — сингл норвежского диджея и продюсера Kygo с участием певца Парсона Джеймса, выпущенный 23 марта 2015 года. Он стал хитом в ряде стран. 21 августа 2015 года была выпущена сольная версия Джеймса. Она была включена в его мини-альбом, The Temple.",
     hint: "DJ + исполнитель: DJ K _ _ _  и певец P _ _ _ _ _  J _ _ _ _",
+  },
+  {
+    audio: "./audio/47.mp3",
+    artist: "Kaoma",
+    song: "«Lambada» — песня франко-бразильской музыкальной группы Kaoma в музыкальном стиле ламбада. Была издана как сингл в 1989 году и впоследствии вошла в 1-й альбом группы.",
+    hint: "DJ + исполнитель: K _ _ _ _",
+  },
+  {
+    audio: "./audio/48.mp3",
+    artist: "Tame Impala",
+    song: "В марте 2023 года группа Tame Impala выпустила песню «Wings of Time», которая вошла в саундтрек к фильму «Дункан и Драгоны: Честь среди воров».",
+    hint: "T _ _ _  I _ _ _ _ _ (в названии упоминается животное)",
+  },
+  {
+    audio: "./audio/49.mp3",
+    artist: "2+2",
+    song: "Песня «Шум дождя» выпущена в 1998 году. В составе группы 2+2 выступал Доминик Джокер.",
+    hint: "Базовый математический пример без результата",
+  },
+  {
+    audio: "./audio/50.mp3",
+    artist: "Ариана",
+    song: "Песня «Под испанским небом» выпущена в 2000 году. В 2001 году Ариана получила «Золотой граммофон» за эту композицию.",
+    hint: "А _ _ _ _ _",
   },
 
 

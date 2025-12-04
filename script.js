@@ -73,6 +73,7 @@ function getAvailableSongs() {
 // Function to randomize and select 10 questions from available pool
 function randomizeQuestions() {
   const availableSongs = getAvailableSongs();
+  console.log(availableSongs);
   
   // Check if we have enough songs
   if (availableSongs.length < 10) {
@@ -117,9 +118,11 @@ function showAllSongsPlayedMessage() {
     usedSongs = []; // Reset the used songs array
     // Reset to original start screen
     startScreen.innerHTML = `
-      <h2>Угадайте исполнителя по песне</h2>
-      <p>Вам будут проигрываться песни, и вы должны угадать исполнителя.</p>
-      <p>У вас есть время длительности песни + 20 секунд на каждый вопрос и 3 попытки.</p>
+        <p>Угадайте исполнителя по отрывку.</p>
+        <p>
+          Если исполнителей несколько, пишите их подряд, без знаков препинания и
+          союзов (пример: Madonna Justin Timberlake)
+        </p>
       <button id="start-btn" class="btn">Начать викторину</button>
     `;
     // Re-initialize event listeners for the new button
