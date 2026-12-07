@@ -29,18 +29,18 @@ export const quizData = [
     song: "Amsterdam, Гектор, Наследство (feat. SKY RAE)",
     hint: "Ледяной Гергерт",
   },
-  // {
-  //   audio: "./audio/06.mp3",
-  //   artist: "Patricia Kaas",
-  //   song: "il me dit que je suis belle",
-  //   hint: "Фамилия почти как у змеи из \"Книги джунглей\"",
-  // },
-  // {
-  //   audio: "./audio/07.mp3",
-  //   artist: "Johnny Hates Jazz",
-  //   song: "Shattered Dreams",
-  //   hint: "Тёзка Леннона не любит определённый жанр музыки",
-  // },
+  {
+    audio: "./audio/06.mp3",
+    artist: "Patricia Kaas",
+    song: "il me dit que je suis belle",
+    hint: "Фамилия почти как у змеи из \"Книги джунглей\"",
+  },
+  {
+    audio: "./audio/07.mp3",
+    artist: "Johnny Hates Jazz",
+    song: "Shattered Dreams",
+    hint: "Тёзка Леннона не любит определённый жанр музыки",
+  },
   // {
   //   audio: "./audio/08.mp3",
   //   artist: "Lara Fabian",
