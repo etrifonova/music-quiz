@@ -33,7 +33,7 @@ export const quizData = [
     audio: "./audio/06.mp3",
     artist: "Patricia Kaas",
     song: "il me dit que je suis belle",
-    hint: "Фамилия почти как у змеи из \"Книги джунглей\"",
+    hint: "P******* K***",
   },
   {
     audio: "./audio/07.mp3",
@@ -120,12 +120,12 @@ export const quizData = [
     song: "«Numb» — песня голландско-израильского исполнителя Дотана, выпущенная 29 мая 2019 года в качестве ведущего сингла с одноимённого мини-альбома на лейбле «7 Layers».",
     hint: "1 слово (5 букв): D _ _ _ _",
   },
-  {
-    audio: "./audio/21.mp3",
-    artist: "Бонд с кнопкой",
-    song: "На кухни",
-    hint: "3 слова (4 буквы, 1 буква, 7 букв): Б _ _ _  с  к _ _ _ _ _ _",
-  },
+  // {
+  //   audio: "./audio/21.mp3",
+  //   artist: "Бонд с кнопкой",
+  //   song: "На кухни",
+  //   hint: "3 слова (4 буквы, 1 буква, 7 букв): Б _ _ _  с  к _ _ _ _ _ _",
+  // },
   {
     audio: "./audio/22.mp3",
     artist: "Elman Trida",
@@ -164,7 +164,7 @@ export const quizData = [
   },
   {
     audio: "./audio/28.mp3",
-    artist: "David Guetta Sia",
+    artist: "David Guetta, Sia",
     song: "«Beautiful People» — песня французского диджея Давида Гетта и австралийской певицы Сии. Песня была выпущена 7 марта 2025 года лейблом What a Music. Авторами выступили Сиа, Гетта, Stargate и Тимофей Резников, последние трое — продюсерами.",
     hint: "Диджей из гетто и певица-шанделир",
   },
@@ -206,9 +206,9 @@ export const quizData = [
   },
   {
     audio: "./audio/35.mp3",
-    artist: "Don Omar Lucenzo",
+    artist: "Don Omar, Lucenzo",
     song: "«Danza Kuduro» — песня пуэрто-риканского музыканта Дона Омара при участии португальско-французского певца Лученцо из совместного альбома Дона Омара Meet the Orphans.",
-    hint: "2 исполнителя: D _ _  O _ _ _ и L _ _ _ _ _ _",
+    hint: "2 исполнителя: D**  O*** и L******",
   },
   {
     audio: "./audio/36.mp3",
@@ -272,7 +272,7 @@ export const quizData = [
   },
   {
     audio: "./audio/46.mp3",
-    artist: "Kygo Parson James",
+    artist: "Kygo, Parson James",
     song: "«Stole the Show» — сингл норвежского диджея и продюсера Kygo с участием певца Парсона Джеймса, выпущенный 23 марта 2015 года. Он стал хитом в ряде стран. 21 августа 2015 года была выпущена сольная версия Джеймса. Она была включена в его мини-альбом, The Temple.",
     hint: "DJ + исполнитель: DJ K _ _ _  и певец P _ _ _ _ _  J _ _ _ _",
   },
