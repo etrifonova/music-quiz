@@ -41,29 +41,29 @@ export const quizData = [
     song: "Shattered Dreams",
     hint: "Тёзка Леннона не любит определённый жанр музыки",
   },
-  // {
-  //   audio: "./audio/08.mp3",
-  //   artist: "Lara Fabian",
-  //   song: "Je Suis Malade",
-  //   hint: "Первые буквы имени и фамилии: L и F",
-  // },
-  // {
-  //   audio: "./audio/09.mp3",
-  //   artist: "Zaz",
-  //   song: "Sous Le Ciel De Paris",
-  //   hint: "Первая буква имени: Z",
-  // },
-  // {
-  //   audio: "./audio/10.mp3",
-  //   artist: "Rag'n'Bone Man",
-  //   song: "Human",
-  //   hint: "R _ _'_'B _ _ _ M _ _",
-  // },
+  {
+    audio: "./audio/08.mp3",
+    artist: "Lara Fabian",
+    song: "Je Suis Malade",
+    hint: "Первые буквы имени и фамилии: L и F",
+  },
+  {
+    audio: "./audio/09.mp3",
+    artist: "Zaz",
+    song: "Que vendra, On ira, Je veux",
+    hint: "Первая буква имени: Z",
+  },
+  {
+    audio: "./audio/10.mp3",
+    artist: "Rag'n'Bone Man",
+    song: "Bitter End, All You Ever Wanted, Human",
+    hint: "R**'*'B*** M**",
+  },
   {
     audio: "./audio/11.mp3",
     artist: "Hozier",
-    song: "Take Me to Church",
-    hint: "H _ _ _ _ _",
+    song: "Do I Wanna Know, Someone New, Take Me to Church",
+    hint: "H*****",
   },
   {
     audio: "./audio/12.mp3",
@@ -158,9 +158,9 @@ export const quizData = [
   },
   {
     audio: "./audio/27.mp3",
-    artist: "Sabrina Carpenter",
-    song: "«Tears» — песня американской певицы Сабрины Карпентер. Она была выпущена 29 августа 2025 года в качестве второго сингла с её седьмого студийного альбома Man’s Best Friend (2025).",
-    hint: "2 слова (7 букв и 9 букв) S _ _ _ _ _ _  C _ _ _ _ _ _ _ _ )",
+    artist: "Kendrick Lamar",
+    song: "King Kunta, Swimming Pools, Not Like Us",
+    hint: "K*******  L****",
   },
   {
     audio: "./audio/28.mp3",
