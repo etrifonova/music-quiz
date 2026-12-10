@@ -45,13 +45,13 @@ export const quizData = [
     audio: "./audio/08.mp3",
     artist: "Lara Fabian",
     song: "Je Suis Malade",
-    hint: "Первые буквы имени и фамилии: L и F",
+    hint: "L*** F*****",
   },
   {
     audio: "./audio/09.mp3",
     artist: "Zaz",
     song: "Que vendra, On ira, Je veux",
-    hint: "Первая буква имени: Z",
+    hint: "Z**",
   },
   {
     audio: "./audio/10.mp3",
@@ -99,14 +99,14 @@ export const quizData = [
   {
     audio: "./audio/17.mp3",
     artist: "Alex Clare",
-    song: "«Too Close» — это песня британского исполнителя Алекса Клэра. Трек был впервые выпущен в Великобритании 15 апреля 2011 года в качестве второго сингла с его дебютного студийного альбома The Lateness of the Hour (2011).",
-    hint: "2 слова (4 буквы и 5 букв): A _ _ _  C _ _ _ _",
+    song: "Up All Night, Treading Water, Too Close",
+    hint: "A*** C****",
   },
   {
     audio: "./audio/18.mp3",
     artist: "Bebe Rexha",
-    song: "«Self Control» — седьмой трек с дебютного студийного альбома Бибы Рексы Expectations.",
-    hint: "2 слова (4 буквы и 5 букв): B _ _ _  R _ _ _ _",
+    song: "I'm Gonna Show You Crazy, I'm a Mess, In the Name of Love",
+    hint: " B*** R****",
   },
   {
     audio: "./audio/19.mp3",
@@ -141,8 +141,8 @@ export const quizData = [
   {
     audio: "./audio/24.mp3",
     artist: "Ваня Дмитриенко",
-    song: "Песня «Венера-Юпитер» — это хит российского певца Вани Дмитриенко, вышедший в декабре 2020 года. Он быстро стал популярным, возглавив чарты Яндекс.Музыки и Apple Music Russia, а в 2021 году занял третье место в итоговом рейтинге Apple Music. За эту песню Дмитриенко получил премию «Золотой граммофон», став самым молодым её обладателем.",
-    hint: "2 слова (4 буквы и 10 букв) В _ _ _  Д _ _ _ _ _ _ _ _ _)",
+    song: "Уф, это любовь, Пицца, Шёлк",
+    hint: "В***  Д*********)",
   },
   {
     audio: "./audio/25.mp3",
