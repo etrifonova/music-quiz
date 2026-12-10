@@ -128,9 +128,9 @@ export const quizData = [
   // },
   {
     audio: "./audio/22.mp3",
-    artist: "Elman Trida",
+    artist: "Elman, Trida",
     song: "С неба",
-    hint: "Исполнитель (5 букв: E _ _ _ _) и исполнительница (5 букв: T _ _ _ _)",
+    hint: "E****, T****",
   },
   {
     audio: "./audio/23.mp3",
@@ -272,9 +272,9 @@ export const quizData = [
   },
   {
     audio: "./audio/46.mp3",
-    artist: "Kygo, Parson James",
+    artist: "DJ Kygo, Parson James",
     song: "«Stole the Show» — сингл норвежского диджея и продюсера Kygo с участием певца Парсона Джеймса, выпущенный 23 марта 2015 года. Он стал хитом в ряде стран. 21 августа 2015 года была выпущена сольная версия Джеймса. Она была включена в его мини-альбом, The Temple.",
-    hint: "DJ + исполнитель: DJ K _ _ _  и певец P _ _ _ _ _  J _ _ _ _",
+    hint: "DJ K***, P***** J****",
   },
   {
     audio: "./audio/47.mp3",
