@@ -32,7 +32,7 @@ export const quizData = [
   {
     audio: "./audio/06.mp3",
     artist: "Patricia Kaas",
-    song: "il me dit que je suis belle",
+    song: "Une fille de l'Est (Девушка с Востока), Quand Jimmy dit (Когда Джимми говорит), Mon mec à moi (Мой парень)",
     hint: "P******* K***",
   },
   {
@@ -135,8 +135,8 @@ export const quizData = [
   {
     audio: "./audio/23.mp3",
     artist: "Doja Cat",
-    song: "«Paint the Town Red» (с англ. — «Уйти в загул») — песня американской рэперши Doja Cat, изданная 8 августа 2023 года звукозаписывающим лейблами Kemosabe и RCA Records в качестве второго сингла из четвёртого студийного альбома Scarlet. Песня имела коммерческий успех, возглавив Billboard Hot 100, Billboard Global 200, многие другие чарты, и вошла в историю Spotify как первая сольная женская рэп-песня, возглавившая чарт US Top 50.",
-    hint: "2 слова (4 буквы и 3 буквы): D _ _ _  C _ _",
+    song: "Juicy, Ain't Shit, Woman",
+    hint: "D*** C**",
   },
   {
     audio: "./audio/24.mp3",
